@@ -12,3 +12,6 @@ Thumbs.db
 *.iml
 .m2/
 .mvn-user/
+csitos-backend/src/main/resources/application-prod.properties
+csitos-backend/src/main/resources/demo_students_README.txt
+csitos-backend/src/main/resources/demo_students_ci1_ci2.csv
