@@ -1,0 +1,22 @@
+# Maven build & wrapper caches
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.m2/
+.mvn-user/
+
+# Environment & logs
+.env
+.env.local
+.env.*.local
+!.env.example
+*.log
+startup-log.txt
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store

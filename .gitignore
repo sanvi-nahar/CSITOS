@@ -1,0 +1,14 @@
+# Root ignores
+.env
+.env.*
+!.env.example
+*.log
+*.sql
+!csitos-backend/src/main/resources/db/migration/*.sql
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+.m2/
+.mvn-user/
